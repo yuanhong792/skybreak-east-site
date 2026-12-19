@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>裂空 · 东海拦截 — SKYBREAK 官方网站</title>
+<meta name="description" content="驾驶歼-36 与歼-50，迎击东海上空的外星舰队。浏览实机画面、旋转查看战机、收听塔台简报，直接在浏览器挑战 12 关战役和无尽拦截。">
+<meta name="theme-color" content="#070e17">
+<meta property="og:title" content="裂空 · 东海拦截 | SKYBREAK">
+<meta property="og:description" content="天穹中队，准许出击。双机型、12 关战役与无尽拦截，浏览器直接游玩。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yuanhong792.github.io/skybreak-east-site/">
+<meta property="og:image" content="https://yuanhong792.github.io/skybreak-east-site/assets/shots/cockpit.jpg">
+<link rel="canonical" href="https://yuanhong792.github.io/skybreak-east-site/">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preload" as="image" href="assets/skybreak.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<svg width="0" height="0" class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+<symbol id="ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="enlarge" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></symbol>
+<symbol id="keys" viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="1.5"/><path d="M4.5 9h2m2.3 0h2m2.4 0h2m2.3 0h2M4.5 12h2m2.3 0h2m2.4 0h2m2.3 0h2M8 15h8"/></symbol>
+<symbol id="plane" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="m22 1-2 7-4.5 6.5L14 22l-2-1-1.4-5.2L7 18.5 6.3 22 5 21l-.6-3.4L1 17l-1-1.3 3.5-.7 2.7-3.6L1 10l-1-2 7.5-1.5L15 2z"/></symbol>
+<symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="1" width="14" height="22" rx="7"/><path d="M12 6v5"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .8A11.4 11.4 0 0 0 8.4 23c.57.1.78-.24.78-.55v-2.13c-3.18.7-3.85-1.35-3.85-1.35-.51-1.32-1.27-1.66-1.27-1.66-1.04-.7.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.34.96.1-.74.4-1.24.73-1.52-2.54-.29-5.2-1.27-5.2-5.64 0-1.25.44-2.27 1.17-3.07-.12-.3-.5-1.46.11-3.04 0 0 .96-.31 3.14 1.17A10.94 10.94 0 0 1 12 6.27c.97.01 1.94.14 2.85.38 2.18-1.48 3.14-1.17 3.14-1.17.62 1.58.23 2.74.11 3.04.74.8 1.18 1.82 1.18 3.07 0 4.38-2.67 5.34-5.21 5.63.41.36.77 1.05.77 2.12v3.12c0 .31.21.66.79.55A11.4 11.4 0 0 0 12 .8Z"/></symbol>
+</svg>
+<header id="bar">
+ <div class="shell">
+ <a class="brand" href="#home" aria-label="裂空官网首页"><img src="assets/mark.svg" alt="">SKYBREAK</a>
+ <nav id="nav" aria-label="站内导航"><a href="#home" aria-current="location">官网首页</a><a href="#gallery">实机画面</a><a href="#jets">战机档案</a><a href="#missions">战役简报</a><button data-guide>操作指南</button></nav>
+ <div class="utility">
+ <button class="listen topAudio" aria-pressed="false" aria-label="试听东海塔台通讯"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="audioText">塔台通讯</span></button>
+ <a class="git" href="https://github.com/yuanhong792/skybreak-east-site" target="_blank" rel="noopener" aria-label="在 GitHub 查看官网仓库"><svg><use href="#github"/></svg><span>GitHub</span><svg><use href="#ext"/></svg></a>
+ <button id="burger" aria-controls="nav" aria-expanded="false" aria-label="展开导航"><span></span></button>
+ </div>
+ </div>
+</header>
+<main>
+<section class="hero" id="home" aria-label="裂空 · 东海拦截">
+ <div class="art" role="img" aria-label="宣传插画，歼-36 飞越东海，外星母舰从云层中出现"></div>
+ <div class="shell landing">
+ <div class="titleGroup">
+ <div class="kicker"><i></i>东海拦截<span></span><b>V2.0</b></div>
+ <h1><img src="assets/logotype.svg" alt="裂空"><span>SKYBREAK<i class="slashes"></i></span></h1>
+ <p>驾驶歼-36 与歼-50，迎击外星舰队。</p>
+ <div class="actions">
+ <a class="start" href="https://skybreak-east-792.hongyuan2025.chatgpt.site/" target="_blank" rel="noopener"><svg><path d="M6 3 21 12 6 21Z" fill="currentColor" stroke="none"/></svg>立即出击</a>
+ <button class="guide" data-guide><svg><use href="#keys"/></svg>操作指南</button>
+ </div>
+ <div class="support"><svg viewBox="0 0 24 24"><path d="M2 4h20v13H2zM8 21h8m-4-4v4"/></svg>浏览器直接游玩<span></span>无需下载</div>
+ </div>
+ <a class="tag" href="#jets" aria-label="查看歼-36 战机档案"><i></i><b>J-36</b><span>重型截击机</span><svg><use href="#ext"/></svg></a>
+ </div>
+</section>
+<section id="gallery" class="shell section">
+ <div class="heading"><h2>实机画面<small>IN-GAME</small></h2><div class="rail"></div><div class="controls"><span class="counter" id="count">01 / 05</span><button class="sqr prev" aria-label="上一张实机画面"><svg><use href="#arrow"/></svg></button><button class="sqr next" aria-label="下一张实机画面"><svg><use href="#arrow"/></svg></button></div></div>
+ <div id="shots" aria-label="实机画面，点击放大"></div>
+</section>
+<section id="jets" class="shell section">
+ <div class="heading"><h2>战机档案<small>AIRCRAFT</small></h2><div class="rail"></div><div class="switch"><button data-jet="36" aria-pressed="true">歼-36</button><button data-jet="50" aria-pressed="false">歼-50</button></div></div>
+ <div class="hangar">
+  <div class="turn" aria-label="旋转战机模型，拖动或按左右方向键" role="slider" tabindex="0" aria-valuemin="0" aria-valuemax="350" aria-valuenow="0" aria-valuetext="0 度">
+   <div class="reticle"></div><div class="jetImage"></div><div class="spinHelp"><svg><use href="#mouse"/></svg>左右拖动查看战机<span id="angle">000°</span></div>
+  </div>
+  <article class="spec" aria-live="polite"><div class="micro" id="specType"></div><h3 id="specName"></h3><p id="specBio"></p><dl id="stats"></dl><div class="fine">数据为游戏设定</div></article>
+ </div>
+</section>
+<section id="missions" class="shell section">
+ <div class="heading"><h2>战役简报<small>MISSIONS</small></h2><div class="rail"></div><span class="micro chapter">12 关战役　/　无尽拦截</span></div>
+ <div class="briefing">
+ <div class="choices" id="levels" aria-label="选择战役"></div>
+ <article class="story">
+ <div class="micro" id="missionId"></div>
+ <h3 id="missionTitle"></h3>
+ <p id="missionText"></p>
+ <button class="listen channel" aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="audioText">试听塔台通讯</span><span id="length"></span></button>
+ </article>
+ </div>
+</section>
+<section class="end"><div class="shell"><h2>天穹中队，准许出击。</h2><a class="start" href="https://skybreak-east-792.hongyuan2025.chatgpt.site/" target="_blank" rel="noopener">进入游戏<svg><use href="#ext"/></svg></a></div></section>
+</main>
+<footer><div class="shell"><a class="brand" href="#home"><img src="assets/mark.svg" alt="">SKYBREAK</a><span>© 2026 裂空 · 东海拦截</span><button data-guide>操作指南</button><a href="assets/radio/NOTICE.txt" target="_blank" rel="noopener">语音声明</a><a class="up" href="#home" aria-label="返回顶部"><svg><use href="#arrow"/></svg></a></div></footer>
+<div id="onAir" role="status" hidden><div><b id="speaker"></b><span id="words"></span></div><button aria-label="关闭通讯"><svg><use href="#cross"/></svg></button><i></i></div>
+<dialog id="light" aria-label="实机画面大图">
+ <div class="modalbar"><span class="counter" id="photoCount"></span><strong id="photoTitle"></strong><button data-close aria-label="关闭大图"><svg><use href="#cross"/></svg></button></div>
+ <div class="picture"><img id="photo" alt=""><button class="sqr prev" aria-label="上一张"><svg><use href="#arrow"/></svg></button><button class="sqr next" aria-label="下一张"><svg><use href="#arrow"/></svg></button></div>
+ <p id="photoNote"></p>
+</dialog>
+<dialog id="guide" aria-label="操作指南">
+ <div class="modalbar"><h2>操作指南</h2><button data-close aria-label="关闭操作指南"><svg><use href="#cross"/></svg></button></div>
+ <div class="tabs switch"><button aria-pressed="true" data-input="0">键鼠操作</button><button aria-pressed="false" data-input="1">触屏操作</button></div>
+ <dl id="manual"></dl>
+ <p>在游戏主界面点「战役选择」，可调整关卡、难度、视角、无线电音量和字幕。</p>
+ <a class="start" href="https://skybreak-east-792.hongyuan2025.chatgpt.site/" target="_blank" rel="noopener">进入游戏<svg><use href="#ext"/></svg></a>
+</dialog>
+<noscript>请启用 JavaScript 以浏览图集、旋转战机和收听通讯。</noscript>
+</body>
+</html>
